@@ -1,28 +1,66 @@
 # python
+# 캐시 폴더 제외 : 실행 속도를 높이기 위해 자동으로 생성하는 캐시 디렉토리
 __pycache__/
-*.pyc
+# 컴파일 파일 제외 : [cod]는 *.pyc, *.pyo, *.pyd 를 한 줄로 표현한 패턴임
+*.py[cod]
+# Jython 컴파일 파일 제외
+*$py.class
+# 최적화 바이트코드 제외
+*.pyo
+# Window
+*.pyd
 
 # Virtual Environment
 .venv/
+venv/
 .env
+env/
+ENV/
 
-# PyCharm
+
+# IDE File(PyCharm, VSCode ..)
 .idea/
+.vscode/
+*.iml
 
-# Dataset
+# OS(운영체제 임시 파일)
+.DS_Store
+Thumbs.db
+
+# 임시 실행 결과 파일들 : log
+*.log
+*.tmp
+*.bak
+
+# Jupyter 관련 파일
+.ipynb_checkpoints/
+
+# 실습중 자동 생성될 수 있는 데이터 파일
+# 팀원간 필요시 개별적으로 주고 받기함(sns, discord, email...)
 *.csv
+#*.txt
 *.xlsx
 *.json
 
-# Model
-*.pth
-*.pt
-*.h5
-*.keras
+# 학습된 모델 / 벡터 파일
+# 대용량 파일은 깃허브에 올리지 않음
+*.model
+*.kv
+*.vec
+*.gz
+eng_w2v
+*.npy
+*.npz
+#*.pth
+#*.pt
+#*.h5
+#*.keras
 
-# os
-.DS_Store
-Thumbs.db
+# matplotlib 등 실행결과 이미지
+*.png
+*.jpg
+*.jpeg
+*.sgv
 
 # 그 외 안올릴 파일들 쭉 나열
 font/

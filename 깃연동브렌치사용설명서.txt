@@ -1,0 +1,14 @@
+# github와 PyCharm프로젝트 연결(마스터)
+
+
+1. 깃허브에 라포지토리(저장소) 만들기함
+-> url저장
+
+2. 파이참 실행 -> 새 프로젝트 만들기(리포지토리 이름과 프로젝트명 같게 함)
+3. 깃허브 저장소와 파이참 프로젝트 연결
+
+git clone url
+git remote add origin https://github.com/사용자계정/프로젝트명.git
+ex)
+git remote add origin https://github.com/Choi-Sangwook/word_embed_project.git
+연결 확인
